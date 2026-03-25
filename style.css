@@ -1,0 +1,56 @@
+/*Background (duh)*/
+body {
+ /* background-color: rgb(255, 0, 128); https://wallpapers.com/images/hd/chess-design-floor-tiles-qfh8hc3vkfj0aiko.jpg*/
+  background-image: url("https://tse1.mm.bing.net/th/id/OIP.cdOSxnkvcFDvxUz3BPSqrgAAAA?pid=Api&P=0&h=180") ;
+}
+/*estilo das caixas*/
+.content{
+  display: grid;
+  grid-template-columns: 3fr 3fr;
+  gap: 7px;
+  padding: 10px;
+}
+.produto{
+  background-color: rgb(255, 224, 49, 0.951);
+
+  background-image: url("https://tse3.mm.bing.net/th/id/OIP.l8k5zxyCjakvBjWvwIetKQAAAA?pid=Api&P=0&h=180") ;
+
+  /*https://tse2.mm.bing.net/th/id/OIP.LKi8oxZQjZglsHFgtKsD_AAAAA?pid=Api&P=0&h=180*/
+  
+  border-image: url("https://wallpapers.com/images/hd/chess-design-floor-tiles-qfh8hc3vkfj0aiko.jpg");
+  padding: 10px;
+  text-align: center;
+  /*border*/
+  border-style: ridge;
+  border: 10px solid rgba(255, 255, 255, 0.822);
+  border-radius: 5px;
+}
+.produtoprunsel
+{
+  /*https://tse3.mm.bing.net/th/id/OIP.ylF-M_zjPrnuIq423rS5oQAAAA?pid=Api&P=0&h=180*/
+  /*background-color: rgba(115, 0, 255, 0.599);*/
+  background-image: url("https://tse4.mm.bing.net/th/id/OIP.6lEA8GPInqPqRww36uGnEwAAAA?pid=Api&P=0&h=180") ;
+  padding: 10px;
+  text-align: center;
+  /*border*/
+  border-style: ridge;
+  border: 10px solid rgb(0, 0, 0);
+  /*border: 10px solid rgba(116, 255, 47, 0.832);*/
+  border-radius: 5px;
+}
+.logo{
+  /* Alinha os elementos na horizontal */
+    justify-content: center;
+    /* Alinha os elementos na vertical */
+    align-items: center;
+    /*grid-template-columns: auto; */
+    border-style: ridge;
+    border: 16px solid rgb(255, 255, 255);
+    border-radius: 11px;
+    padding: 25px;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.a68zrob30J4ftmU853jDvAAAAA?pid=Api&P=0&h=180");
+}
+.read {
+  font: #ffffff;
+  font-size:255px
+}
